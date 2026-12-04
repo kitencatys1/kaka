@@ -1,0 +1,12 @@
+App(
+    appid="my_app",
+    name="My App",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="my_app_main",
+    stack_size=4 * 1024,
+    fap_category="Games",
+    fap_icon="icon.png",
+    fap_author="",
+    fap_version=(1, 0),
+    fap_description="------- Made in shadebox.net",
+)
